@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 2</title>
+</head>
+<body>
+  <p>Multiply every number with 12 :-</p>
+  <p id="product_value"></p>
+
+  <script>
+    var numbers = [24, 74, 15, 63, 89];
+
+    function myFunction(num) {
+      return num * 12;
+    }
+
+    var newArray = numbers.map(myFunction);
+
+    document.getElementById("product_value").innerHTML = newArray;
+  </script>
+</body>
+</html>
